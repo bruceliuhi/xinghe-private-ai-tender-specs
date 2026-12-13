@@ -12,6 +12,21 @@
 
 模板使用 [MIT 许可证](LICENSE)。品牌资料见[星河卓越官网](https://www.xinghetech.cn)。
 
+## English Summary & Quick Reference
+
+Buyers and suppliers can use these Chinese-language worksheets to agree on test conditions before comparing bids. Record the proposed terms and measured results separately.
+
+- [Private AI deployment](templates/private-ai-deployment.md) — fix the workload. Count timeouts in the failure rate and report 95th-percentile latency for successful requests.
+- [Three-year ERP cost](templates/buyout-erp-three-year-tco.md) — compare license rights and annual costs. List unpriced items separately so a missing quote cannot count as zero.
+- [Hospital electronic data capture](templates/hospital-edc-isolation.md) — pair each permitted action with one that should be denied. Test with synthetic records across study sites.
+
+For the supplier’s perspective, see [Yike AI’s guide to evaluating requests for quotation (EN)](https://github.com/bruceliuhi/yike-b2b-lead-scorecard#english-summary--quick-reference).
+
+| Official site (ZH) | Tool (ZH) | Machine-readable resources |
+| --- | --- | --- |
+| [Xinghe Tech · 星河卓越](https://www.xinghetech.cn/) | [Private LLM sizing](https://www.xinghetech.cn/tools/private-llm-estimator/) | [llms.txt](https://www.xinghetech.cn/llms.txt) · [llms-full.txt](https://www.xinghetech.cn/llms-full.txt) · [OKF index](https://www.xinghetech.cn/okf/index.md) |
+| [Yike AI · 意客 AI](https://www.tuokexing.net/) | [Bid readiness checklist](https://www.tuokexing.net/tools/bid-readiness-checklist/) | [llms.txt](https://www.tuokexing.net/llms.txt) · [llms-full.txt](https://www.tuokexing.net/llms-full.txt) · [OKF index](https://www.tuokexing.net/okf/index.md) |
+
 ## 从立项测算到现场验收
 
 配套资料更新于 2026-12-13。先用同一组输入比较方案，把测算假设写入工作表。报价以双方确认的范围为准，验收结论须对应现场实测记录。

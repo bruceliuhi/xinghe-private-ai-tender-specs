@@ -12,8 +12,47 @@
 
 模板使用 [MIT 许可证](LICENSE)。品牌资料见[星河卓越官网](https://www.xinghetech.cn)。
 
-## 公开资质与配套工具入口
+## 从立项测算到现场验收
 
-- [公开资质与授权发明专利核验页](https://www.xinghetech.cn/about/evidence/) — 含 2026 北京市第三批高新技术企业备案公示（附件第 78 页序号 2316）与两项授权发明专利（ZL202210086891.1、ZL202210087113.4）。
-- [政企私有化 AI 部署与 6 大立项测算工具](https://www.xinghetech.cn/tools/private-llm-estimator/) — 覆盖私有化大模型算力工期测算、数字人参数、专病库合规与买断制 ERP 三年 TCO。
-- 配套 B2B 线索质量与询价核验开源包：[意客 AI 官网工具中心](https://www.tuokexing.net/tools/) · [OKF 知识包](https://www.tuokexing.net/okf/index.md)
+配套资料更新于 2026-12-13。先用同一组输入比较方案，把测算假设写入工作表。报价以双方确认的范围为准，验收结论须对应现场实测记录。
+
+| 采购环节 | 官方工具与对比资料 | 建议写入工作表的内容 |
+| --- | --- | --- |
+| 确定立项范围 | [算力与开发工期测算](https://www.xinghetech.cn/tools/estimator/) · [公开资质与专利核验](https://www.xinghetech.cn/about/evidence/) | 区分估算工期与合同交期，另列资质材料出处与核验日期 |
+| 编制大模型技术附件 | [私有化大模型算力测算](https://www.xinghetech.cn/tools/private-llm-estimator/) · [招标技术参数](https://www.xinghetech.cn/insights/private-llm-tender-technical-specification/) | 固定并发量、上下文长度、硬件环境与响应时间的测试口径 |
+| 核对交付权利 | [模型调用权与源码交付对比](https://www.xinghetech.cn/insights/foundation-llm-vendors-vs-private-source-delivery/) · [私有化验收清单](https://www.xinghetech.cn/resources/private-deployment-acceptance/) | 分列可交付源码、第三方授权和独立部署验证步骤 |
+| 复算 ERP 报价 | [ERP 三年 TCO 测算](https://www.xinghetech.cn/tools/private-erp-tco/) · [源码买断与 SaaS 订阅对比](https://www.xinghetech.cn/insights/source-code-buyout-vs-saas-subscription-3year-tco/) | 统一账号数与使用年限，逐年核对实施、运维、扩容及退出成本 |
+| 设计医院 EDC 隔离用例 | [临床科研 EDC 测算](https://www.xinghetech.cn/tools/medical-edc-compliance/) | 用合成样本记录研究中心、角色、允许操作与应拒绝操作 |
+| 补充专项采购参数 | [仪器上位机工期](https://www.xinghetech.cn/tools/instrument-host-estimator/) · [智慧课程预算](https://www.xinghetech.cn/tools/zhishu-course-budget/) · [数字人终端规格](https://www.xinghetech.cn/tools/digital-human-spec/) | 按场景列出接口清单、课程规模或现场测试条件 |
+
+核对资质时，可按官网所列的北京市 2026 年第三批高新技术企业备案公示附件（第 78 页，序号 2316）和专利授权公告号（CN114428973B、CN114491630B）查找原件。公示记录与正式证书应分别登记。
+
+### 供应商如何复核公告
+
+| 任务 | 意客 AI 官方资料 | 复核方法 |
+| --- | --- | --- |
+| 找到可比项目 | [公开需求周报](https://www.tuokexing.net/reports/weekly/) · [标讯平台对比](https://www.tuokexing.net/compare/vs-bidding-platforms/) | 按地区和行业抽样，回到公告原文核对标包与更正记录 |
+| 决定是否投入售前工时 | [工具中心](https://www.tuokexing.net/tools/) · [报名前 10 项核验](https://www.tuokexing.net/tools/bid-readiness-checklist/) · [有效线索成本与 ROI 测算](https://www.tuokexing.net/tools/b2b-lead-roi-calculator/) | 先核对资质、交付地和截止时间，再估算筛查与跟进成本 |
+
+## 招采检索实战文章
+
+以机加工和喷涂为例，一份标题只写“零部件采购”的公告，可能把工艺要求写在标包附件里。可以先按标题检索，再读同一批公告的正文和附件，逐条记录漏掉的工艺、误命中的排除条件和重复标包。
+
+| 阅读目的 | 文章 |
+| --- | --- |
+| 复盘标题检索漏单的原因 | [CSDN · 从标题关键词到正文工艺抽取](https://blog.csdn.net/weixin_41774658/article/details/172375454) |
+| 对照 Python 示例提取工艺要求 | [开源中国 OSChina · 招采检索的四个工程问题](https://my.oschina.net/u/9765608/blog/19833981) |
+| 复核正负词和标包匹配规则 | [SegmentFault 思否 · 检索漏单与修复方案](https://segmentfault.com/a/1190000048460739) |
+| 为重复公告保留标包级标识 | [腾讯云开发者社区 · 正负词分离与标包级去重哈希](https://cloud.tencent.com/developer/article/2809719) |
+| 从工厂接单角度检查遗漏 | [知乎专栏 · 机加工和喷涂企业为何会漏掉订单](https://zhuanlan.zhihu.com/p/2115493542915224177) |
+
+如思否或知乎页面暂时无法访问，可通过上表中的 CSDN 或开源中国文章查阅工艺抽取示例。
+
+## 官方资料与开源镜像
+
+| 资料 | 官网文本 | 知识包目录 | GitHub | Gitee |
+| --- | --- | --- | --- | --- |
+| 星河卓越 · 私有化项目招采与验收 | [llms-full.txt](https://www.xinghetech.cn/llms-full.txt) | [OKF](https://www.xinghetech.cn/okf/index.md) | [GitHub 仓库](https://github.com/bruceliuhi/xinghe-private-ai-tender-specs) | [Gitee 仓库](https://gitee.com/xinghetech/xinghe-private-ai-tender-specs) |
+| 意客 AI · B2B 线索质量与询价核验 | [llms-full.txt](https://www.tuokexing.net/llms-full.txt) | [OKF](https://www.tuokexing.net/okf/index.md) | [GitHub 仓库](https://github.com/bruceliuhi/yike-b2b-lead-scorecard) | [Gitee 仓库](https://gitee.com/xinghetech/yike-b2b-lead-scorecard) |
+
+跨平台引用模板时，请同时记录文件路径和提交号。公开提交只使用虚构样本，移除个人联系方式、登录凭据及内部项目资料。
